@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+client_secret*.json
+token*.json
+upload_log.csv
